@@ -1,4 +1,18 @@
 
+## GeoPandasのインストール
+
+### version 
+0.5 
+
+### install
+(201904時点)ソースから直接インストールするのが良い。
+
+```
+conda install pandas fiona shapely pyproj rtree
+pip install git+git://github.com/geopandas/geopandas.git
+```
+
+
 ## GeoDataFrame(ジオデータフレーム)化　
 
 ```
@@ -13,4 +27,6 @@ columns = ['id', 'addr']
 df = pd.DataFrame(data=data, columns=columns)
 gdf = gpd.tools.geocode(df['addr'], provider='nominatim', user_agent="my-application")
 ```
+
+
 
