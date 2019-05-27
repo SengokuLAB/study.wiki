@@ -5,12 +5,14 @@
 0.5 
 
 ### install
-(201904時点)ソースから直接インストールするのが良い。
+(201904時点)ソースから直接インストールするのが良い。（gitがインストールされている前提）
 
 ```
 conda install pandas fiona shapely pyproj rtree
 pip install git+git://github.com/geopandas/geopandas.git
 ```
+
+うまくいかない場合は、GoogleColaboratryを使うことがおすすめ。
 
 
 ## GeoDataFrame(ジオデータフレーム)化　
