@@ -14,6 +14,7 @@ pip install git+git://github.com/geopandas/geopandas.git
 
 うまくいかない場合は、GoogleColaboratryを使うことがおすすめ。
 
+参考までに[サンプルコード](https://colab.research.google.com/drive/1CAJxe7g0o38t8VbDtKUxyCZOubutipKd#scrollTo=ARYT-oZ-_0af) を共有します。
 
 ## GeoDataFrame(ジオデータフレーム)化　
 
