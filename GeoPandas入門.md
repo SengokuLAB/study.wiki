@@ -7,6 +7,12 @@
 ### install
 (201904時点)ソースから直接インストールするのが良い。（gitがインストールされている前提）
 
+MacOSの場合、brewで下記をインストール（GeoPandasはver0.5以上では空間インデックスがデフォルトで読み込まれるようになっているため）
+```
+brew install spatialindex
+```
+
+pipでインストール
 ```
 pip install pandas fiona shapely pyproj rtree
 pip install git+git://github.com/geopandas/geopandas.git
