@@ -8,7 +8,7 @@
 (201904時点)ソースから直接インストールするのが良い。（gitがインストールされている前提）
 
 ```
-conda install pandas fiona shapely pyproj rtree
+pip install pandas fiona shapely pyproj rtree
 pip install git+git://github.com/geopandas/geopandas.git
 ```
 
@@ -33,5 +33,6 @@ gdf = gpd.GeoDataFrame(
 gdf
 ```
 
-
-
+## 追記
+* condaとpipを一緒に使わない方が良いです。anacondaを推奨していません。
+* venvなどで仮想環境上での実施をお願いします。
